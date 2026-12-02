@@ -1,0 +1,30 @@
+name: exEnderchest
+version: '${version}'
+description: Expands the vanilla Ender Chest from 3 up to 6 rows through a purchase GUI.
+
+main: github.io.vv1sion.exEnderchest.ExEnderchest
+api-version: '1.21'
+folia-supported: true
+load: POSTWORLD
+
+authors: [ vv1sion ]
+
+softdepend: [ Vault, floodgate ]
+
+commands:
+  enderchestslots:
+    aliases: [ ecslots ]
+    description: Opens the Ender Chest upgrade menu.
+    usage: /enderchestslots [set <player> <rows>]
+  exenderchest:
+    aliases: [ eec ]
+    description: Manages exEnderchest.
+    usage: /exenderchest reload
+
+permissions:
+  exenderchest.reload:
+    description: Allows reloading the configuration.
+    default: op
+  exenderchest.admin.changerow:
+    description: Allows setting the Ender Chest row count of any player.
+    default: op

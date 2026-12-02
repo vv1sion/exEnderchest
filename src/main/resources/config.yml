@@ -1,0 +1,15 @@
+row-prices:
+  - 50000.0
+  - 100000.0
+  - 250000.0
+
+gui:
+  buy-cooldown-ms: 1500
+  set-cooldown-ms: 3000
+
+sounds:
+  open: "minecraft:block.ender_chest.open"
+  close: "minecraft:block.ender_chest.close"
+  click: "minecraft:ui.button.click"
+  success: "minecraft:entity.player.levelup"
+  denied: "minecraft:block.note_block.bass"

@@ -1,0 +1,69 @@
+prefix: "&7[&5Ender Chest&7] "
+
+enderchest:
+  title: "&5Ender Chest"
+
+gui:
+  upgrade:
+    title: "&8Ender Chest Upgrade"
+    filler:
+      name: " "
+    border:
+      name: " "
+    info:
+      name: "&5Your Ender Chest"
+      lore:
+        - "&7Rows: &d<rows>&8/&d<max>"
+        - "&7Slots: &d<slots>"
+        - ""
+        - "<bar>"
+    open:
+      name: "&dOpen Ender Chest"
+      lore:
+        - "&7Click to open your chest."
+    buy:
+      name: "&aBuy next row"
+      lore:
+        - "&7Price: &e<price>"
+        - "&7Balance: &e<balance>"
+        - ""
+        - "&aClick to buy"
+    buy-unaffordable:
+      name: "&cBuy next row"
+      lore:
+        - "&7Price: &e<price>"
+        - "&7Balance: &e<balance>"
+        - ""
+        - "&cNot enough money"
+    maxed:
+      name: "&7Maximum size reached"
+      lore:
+        - "&7Your Ender Chest is fully expanded."
+    bar:
+      owned: "&d▰"
+      locked: "&8▱"
+
+bedrock:
+  title: "Ender Chest Upgrade"
+  content: "Rows: <rows>/<max>\nSlots: <slots>"
+  content-next: "Rows: <rows>/<max>\nSlots: <slots>\nNext row: <price>\nBalance: <balance>"
+  open: "Open Ender Chest"
+  buy: "Buy next row (<price>)"
+  close: "Close"
+
+messages:
+  bought: "<prefix>&aYou bought an additional Ender Chest row!"
+  maxed: "<prefix>&cYour Ender Chest has already reached its maximum size."
+  insufficient-funds: "<prefix>&cYou don't have enough money. The next row costs &e<price>&c."
+  no-economy: "<prefix>&cNo economy provider is available."
+  buy-cooldown: "<prefix>&cPlease wait &e<seconds>s&c before buying again."
+  players-only: "<prefix>&cOnly players can open this menu."
+  no-permission: "<prefix>&cYou don't have permission to do that."
+  usage-set: "<prefix>&cUsage: /enderchestslots set <player> <rows>"
+  player-not-found: "<prefix>&cPlayer &e<player>&c is not online."
+  invalid-number: "<prefix>&cRows must be a number."
+  rows-range: "<prefix>&cRows must be between &e<min>&c and &e<max>&c."
+  set-cooldown: "<prefix>&cPlease wait &e<seconds>s&c before using this again."
+  set-success: "<prefix>&a<player> now has &e<rows>&a Ender Chest rows."
+  usage: "<prefix>&cUsage: /exenderchest reload"
+  reloaded: "<prefix>&aConfiguration reloaded."
